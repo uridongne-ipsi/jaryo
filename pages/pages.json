@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-08",
+ "updated": "2026-12-02",
  "season": {
   "on": true,
   "end": "2026-12-02T21:00:00+09:00",
@@ -9,6 +9,16 @@
   "page_title": "수리논술 실전 모의고사",
   "tag": "기간 한정 · 12/2까지"
  },
+ "seasons": [
+  {
+   "on": true,
+   "end": "2027-03-01T00:00:00+09:00",
+   "tag": "예비 고1·2·3",
+   "title": "마지막 조각",
+   "sub": "흔들리지 않는 1등급을 위한 책 · 무료 맛보기",
+   "url": "https://uridongne-ipsi.co.kr/book/?utm_source=app_season"
+  }
+ ],
  "try": {
   "title": "이번 주 무료 첨삭 맛보기",
   "desc": "매주 한 문항, 직접 쓴 답안을 첨삭",
