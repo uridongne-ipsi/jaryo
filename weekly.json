@@ -56,6 +56,25 @@
    "prob_pdf": "weekly/m003_prob.pdf",
    "sol_pdf": "weekly/m003_sol.pdf",
    "src": "2027학년도 대학수학능력시험 6월 모의평가 확률과 통계 26번"
+  },
+  {
+   "from": "2026-12-07T00:00:00+09:00",
+   "id": "m004",
+   "no": 4,
+   "subject": "공통수학1",
+   "unit": "다항식",
+   "img": "weekly/m004_prob.png",
+   "type": "mc",
+   "answer": "4",
+   "hint": "R(−1) = 3, R(2) = −3을 식 두 개가 아니라 점 두 개로 보면, R(3)은 어디에 있을까?",
+   "sol": [
+    "weekly/m004_sol1.png",
+    "weekly/m004_sol2.png",
+    "weekly/m004_sol3.png"
+   ],
+   "prob_pdf": "weekly/m004_prob.pdf",
+   "sol_pdf": "weekly/m004_sol.pdf",
+   "src": "2026년 3월 고2 전국연합학력평가 9번"
   }
  ],
  "try": [
