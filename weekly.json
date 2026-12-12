@@ -75,6 +75,25 @@
    "prob_pdf": "weekly/m004_prob.pdf",
    "sol_pdf": "weekly/m004_sol.pdf",
    "src": "2026년 3월 고2 전국연합학력평가 9번"
+  },
+  {
+   "from": "2026-12-14T00:00:00+09:00",
+   "id": "m005",
+   "no": 5,
+   "subject": "대수",
+   "unit": "삼각함수",
+   "img": "weekly/m005_prob.png",
+   "type": "mc",
+   "answer": "2",
+   "hint": "구하려는 BC는 어떤 각 하나만 알면 정해질까 — 그 각을 알려면 삼각형의 실제 크기가 꼭 필요할까?",
+   "sol": [
+    "weekly/m005_sol1.png",
+    "weekly/m005_sol2.png",
+    "weekly/m005_sol3.png"
+   ],
+   "prob_pdf": "weekly/m005_prob.pdf",
+   "sol_pdf": "weekly/m005_sol.pdf",
+   "src": "2027학년도 대학수학능력시험 10번"
   }
  ],
  "try": [
