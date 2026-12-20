@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "season": {
   "on": true,
   "end": "2027-03-01T00:00:00+09:00",
@@ -868,6 +868,12 @@
    "s": "채점기준과 기출로 배우는 답안 쓰는 법\n수리논술을 처음 시작하는 수험생",
    "url": "https://uridongne-ipsi.co.kr/firstanswer/",
    "n": "firstanswer"
+  },
+  {
+   "b": "알고 가는 입시\n학부모 입시책",
+   "s": "2027년 고1 · 고2 · 고3 학부모편\n기본 상식부터 많이들 후회하는 것까지",
+   "url": "https://uridongne-ipsi.co.kr/parents/",
+   "n": "parents"
   },
   {
    "b": "수리논술\n점수가 되는 답안",
