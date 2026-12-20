@@ -94,6 +94,25 @@
    "prob_pdf": "weekly/m005_prob.pdf",
    "sol_pdf": "weekly/m005_sol.pdf",
    "src": "2027학년도 대학수학능력시험 10번"
+  },
+  {
+   "from": "2026-12-21T00:00:00+09:00",
+   "id": "m006",
+   "no": 6,
+   "subject": "미적분 I",
+   "unit": "미분",
+   "img": "weekly/m006_prob.png",
+   "type": "mc",
+   "answer": "1",
+   "hint": "이차함수에서 구간의 평균변화율이 0이라면, 접선의 기울기가 0인 곳은 그 구간의 어디일까?",
+   "sol": [
+    "weekly/m006_sol1.png",
+    "weekly/m006_sol2.png",
+    "weekly/m006_sol3.png"
+   ],
+   "prob_pdf": "weekly/m006_prob.pdf",
+   "sol_pdf": "weekly/m006_sol.pdf",
+   "src": "2022년 11월 고2 전국연합학력평가 10번"
   }
  ],
  "try": [
