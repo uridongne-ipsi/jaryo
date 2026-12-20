@@ -838,6 +838,20 @@
   },
   {
    "on": true,
+   "end": "2027-03-01T00:00:00+09:00",
+   "tag": "학부모님을 위한 책 · 알고 가는 입시",
+   "title": "무엇을 언제 알아야 하는지,\n미리 알 수 있습니다",
+   "sub": "2027년 고1 · 고2 · 고3 학부모편\n무료 미리보기",
+   "imgs": [
+    "https://uridongne-ipsi.co.kr/parents/img/cover_g1.jpg",
+    "https://uridongne-ipsi.co.kr/parents/img/cover_g2.jpg",
+    "https://uridongne-ipsi.co.kr/parents/img/cover_g3.jpg"
+   ],
+   "url": "https://uridongne-ipsi.co.kr/parents/",
+   "utm": true
+  },
+  {
+   "on": true,
    "end": "2027-01-08T00:00:00+09:00",
    "w": "half",
    "tag": "이용 코드 혜택 · 무료",
