@@ -959,6 +959,113 @@
      "n": "shop"
     }
    ]
+  },
+  "heads": [
+   {
+    "from": "2026-12-01T00:00:00+09:00",
+    "issue": "12 · 1월호 — 정시",
+    "dday": {
+     "at": "2027-01-07",
+     "text": "원서 마감까지",
+     "last": "원서 마감일입니다"
+    },
+    "kick": "이번 호 머리기사 · 우리동네 정시분석기",
+    "h": "기회와 위험을 알고 고르시도록,\n지난 결과를 다 모았습니다",
+    "lead": "직접 보고, 정리해서 보고,\n그래도 어려우면 사람에게 묻는 순서입니다.",
+    "steps": [
+     {
+      "step": "1 · 직접 보기",
+      "h": "우리동네 정시분석기",
+      "p": "내 점수로 학과마다 안정~부족 다섯 칸, 작년 합격선과 내 차이를 봅니다.",
+      "img": "https://uridongne-ipsi.co.kr/promo/an_paid.jpg",
+      "alt": "정시분석기 이용 코드 결과 화면 견본",
+      "btn": {
+       "t": "이용 코드로 할 수 있는 것 보기",
+       "url": "https://uridongne-ipsi.co.kr/jeongsi/"
+      },
+      "links": [
+       {
+        "t": "이용 코드로 들어가기",
+        "url": "https://uridongne-jeongsi.pages.dev/?go=code"
+       },
+       {
+        "t": "무료 환산점수 계산",
+        "url": "https://uridongne-jeongsi.pages.dev/?go=free"
+       }
+      ]
+     },
+     {
+      "step": "2 · 정리해서 보기",
+      "h": "최종 지원 정리 리포트",
+      "p": "가·나·다 세 원서를 사진 2장으로 정리해 드립니다. 이용 코드 혜택입니다.",
+      "img": "https://uridongne-ipsi.co.kr/promo/report1.jpg",
+      "alt": "최종 지원 정리 리포트 견본",
+      "links": [
+       {
+        "t": "견본과 안내 보기",
+        "url": "https://uridongne-ipsi.co.kr/report/"
+       }
+      ]
+     },
+     {
+      "step": "3 · 사람에게 묻기 · 이용자 전용",
+      "h": "서면 정시 상담",
+      "p": "세 도구의 판단과 상담자 의견을 리포트 6장에 담아 드립니다.",
+      "img": "https://uridongne-ipsi.co.kr/promo/consult1.jpg",
+      "alt": "서면 정시 상담 리포트 견본(가상 예시)",
+      "links": [
+       {
+        "t": "견본과 신청 방법",
+        "url": "https://uridongne-ipsi.co.kr/seomyeon/"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "from": "2027-01-08T00:00:00+09:00",
+    "issue": "2027년 — 재수",
+    "kick": "이번 호 머리기사 · 우리동네 독재나침반",
+    "h": "혼자 재수해도,\n함께 앉아 있는 방이 있습니다",
+    "lead": "독서실에 있어도 집에 있어도,\n같은 시간에 공부하는 학생들과\n한 방에 앉습니다.",
+    "steps": [
+     {
+      "step": "혼자 재수하는 학생에게 · 무료",
+      "h": "우리동네 독재나침반",
+      "p": "내일 공부할 시간을 전날 스스로 정하고, 지킨 날에는 도장을 받습니다. 이름 대신 닉네임과 캐릭터만 보입니다.",
+      "img": "https://uridongne-ipsi.co.kr/dokjae/img/room.jpg",
+      "alt": "우리동네 독재나침반 학습방 배치도(가상 학생)",
+      "cap": "학습방 · 크게 보기",
+      "btn": {
+       "t": "어떤 곳인지 보고 신청하기",
+       "url": "https://uridongne-ipsi.co.kr/dokjae/"
+      },
+      "links": [
+       {
+        "t": "코드가 있다면 들어가기",
+        "url": "https://dokjae.uridongne-ipsi.co.kr/"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "dokjae": {
+   "on": true,
+   "tag": "혼자 재수하는 학생에게",
+   "h": "우리동네 독재나침반",
+   "p": "혼자 재수하는 학생을 위한\n무료 온라인 공부방입니다.",
+   "links": [
+    {
+     "t": "어떤 곳인지 보기",
+     "url": "https://uridongne-ipsi.co.kr/dokjae/"
+    },
+    {
+     "t": "코드로 들어가기",
+     "url": "https://dokjae.uridongne-ipsi.co.kr/"
+    }
+   ],
+   "end": "2027-01-08T00:00:00+09:00"
   }
  }
 }
