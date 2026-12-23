@@ -888,16 +888,77 @@
    "n": "firstanswer"
   },
   {
+   "b": "수리논술 실전 답안\n난이도순 기출 문제집",
+   "s": "기출을 직접 써 보고 줄마다 견주기\n수능 범위 · 미적분Ⅱ · 기하",
+   "url": "https://uridongne-ipsi.co.kr/realanswer/",
+   "n": "realanswer"
+  },
+  {
    "b": "알고 가는 입시\n학부모 입시책",
    "s": "2027년 고1 · 고2 · 고3 학부모편\n기본 상식부터 많이들 후회하는 것까지",
    "url": "https://uridongne-ipsi.co.kr/parents/",
    "n": "parents"
   },
   {
-   "b": "수리논술\n점수가 되는 답안",
+   "b": "대학별 수리논술\n기출 해설",
    "s": "대학별 기출 6문항 PDF\n채점 기준에 맞춰 쓰는 법",
    "go": "shop",
    "n": "shop"
   }
- ]
+ ],
+ "front": {
+  "shelf": {
+   "title": "책장",
+   "sub": "책마다 무료 맛보기 PDF",
+   "books": [
+    {
+     "imgs": [
+      "https://uridongne-ipsi.co.kr/book/img/cover_common.jpg"
+     ],
+     "tag": "수학 학습 PDF · 4권",
+     "h": "마지막 조각",
+     "p": "예비 고1은 공통수학,\n예비 고2 · 3은 대수 · 미적분Ⅰ · 확률과 통계",
+     "url": "https://uridongne-ipsi.co.kr/book/",
+     "n": "book"
+    },
+    {
+     "imgs": [
+      "https://uridongne-ipsi.co.kr/firstanswer/img/cover.jpg"
+     ],
+     "tag": "답안 작성 기본서 · 398쪽",
+     "h": "수리논술 첫 답안",
+     "p": "맞게 푼 풀이가 왜 깎이는지,\n답안의 줄로 보여 드립니다",
+     "url": "https://uridongne-ipsi.co.kr/firstanswer/",
+     "n": "firstanswer"
+    },
+    {
+     "imgs": [
+      "https://uridongne-ipsi.co.kr/realanswer/img/cover_suneung.jpg"
+     ],
+     "tag": "새로 나온 책 · 기출 문제집 4권",
+     "h": "수리논술 실전 답안",
+     "p": "기출을 직접 써 보고,\n채점기준과 줄마다 견줍니다",
+     "url": "https://uridongne-ipsi.co.kr/realanswer/",
+     "n": "realanswer"
+    },
+    {
+     "imgs": [
+      "https://uridongne-ipsi.co.kr/parents/img/cover_g1.jpg"
+     ],
+     "tag": "학부모 입시책 · 3권",
+     "h": "알고 가는 입시",
+     "p": "2027년 고1 · 고2 · 고3 학부모편.\n우리 아이 학년 한 권이면 됩니다",
+     "url": "https://uridongne-ipsi.co.kr/parents/",
+     "n": "parents"
+    }
+   ],
+   "more": [
+    {
+     "t": "대학별 수리논술 기출 해설 PDF",
+     "go": "shop",
+     "n": "shop"
+    }
+   ]
+  }
+ }
 }
