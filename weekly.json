@@ -132,6 +132,159 @@
    "prob_pdf": "weekly/m007_prob.pdf",
    "sol_pdf": "weekly/m007_sol.pdf",
    "src": "2020년 10월 고3 전국연합학력평가 수학 가형 10번"
+  },
+  {
+   "from": "2027-01-04T00:00:00+09:00",
+   "id": "m008",
+   "no": 8,
+   "subject": "공통수학1",
+   "unit": "다항식",
+   "img": "weekly/m008_prob.png",
+   "type": "num",
+   "answer": "6",
+   "hint": "두 나머지 조건을 하나씩 식으로 옮기기 전에, 두 조건을 한꺼번에 담는 식의 꼴은 없을까?",
+   "sol": [
+    "weekly/m008_sol1.png",
+    "weekly/m008_sol2.png",
+    "weekly/m008_sol3.png"
+   ],
+   "prob_pdf": "weekly/m008_prob.pdf",
+   "sol_pdf": "weekly/m008_sol.pdf",
+   "src": "2025년 9월 고1 전국연합학력평가 25번"
+  },
+  {
+   "from": "2027-01-11T00:00:00+09:00",
+   "id": "m009",
+   "no": 9,
+   "subject": "공통수학1",
+   "unit": "방정식과 부등식",
+   "img": "weekly/m009_prob.png",
+   "type": "mc",
+   "answer": "4",
+   "hint": "z를 구하지 않고도 z와 켤레복소수의 곱에 바로 닿을 길은 없을까?",
+   "sol": [
+    "weekly/m009_sol1.png",
+    "weekly/m009_sol2.png",
+    "weekly/m009_sol3.png"
+   ],
+   "prob_pdf": "weekly/m009_prob.pdf",
+   "sol_pdf": "weekly/m009_sol.pdf",
+   "src": "2025년 3월 고2 전국연합학력평가 11번"
+  },
+  {
+   "from": "2027-01-18T00:00:00+09:00",
+   "id": "m010",
+   "no": 10,
+   "subject": "공통수학1",
+   "unit": "방정식과 부등식",
+   "img": "weekly/m010_prob.png",
+   "type": "num",
+   "answer": "6",
+   "hint": "α, β가 근이면 x² + ax + 5는 어떤 두 일차식의 곱일까? 그 식에 무엇을 넣으면 (α − 1)(β − 1)이 될까?",
+   "sol": [
+    "weekly/m010_sol1.png",
+    "weekly/m010_sol2.png",
+    "weekly/m010_sol3.png"
+   ],
+   "prob_pdf": "weekly/m010_prob.pdf",
+   "sol_pdf": "weekly/m010_sol.pdf",
+   "src": "2026년 6월 고1 전국연합학력평가 24번"
+  },
+  {
+   "from": "2027-01-25T00:00:00+09:00",
+   "id": "m011",
+   "no": 11,
+   "subject": "공통수학1",
+   "unit": "방정식과 부등식",
+   "img": "weekly/m011_prob.png",
+   "type": "mc",
+   "answer": "3",
+   "hint": "m이 바뀌면 이 포물선은 모양이 바뀔까, 자리만 바뀔까? 자리만 바뀐다면 꼭짓점은 어떤 길을 따라 움직일까?",
+   "sol": [
+    "weekly/m011_sol1.png",
+    "weekly/m011_sol2.png",
+    "weekly/m011_sol3.png",
+    "weekly/m011_sol4.png"
+   ],
+   "prob_pdf": "weekly/m011_prob.pdf",
+   "sol_pdf": "weekly/m011_sol.pdf",
+   "src": "2026년 6월 고1 전국연합학력평가 9번"
+  },
+  {
+   "from": "2027-02-01T00:00:00+09:00",
+   "id": "m012",
+   "no": 12,
+   "subject": "공통수학1",
+   "unit": "방정식과 부등식",
+   "img": "weekly/m012_prob.png",
+   "type": "mc",
+   "answer": "5",
+   "hint": "해가 −1 < x < 3이라면, x = 3에서 부등식의 양변은 어떤 관계일까?",
+   "sol": [
+    "weekly/m012_sol1.png",
+    "weekly/m012_sol2.png",
+    "weekly/m012_sol3.png"
+   ],
+   "prob_pdf": "weekly/m012_prob.pdf",
+   "sol_pdf": "weekly/m012_sol.pdf",
+   "src": "2018년 11월 고1 전국연합학력평가 14번"
+  },
+  {
+   "from": "2027-02-08T00:00:00+09:00",
+   "id": "m013",
+   "no": 13,
+   "subject": "공통수학1",
+   "unit": "경우의 수",
+   "img": "weekly/m013_prob.png",
+   "type": "mc",
+   "answer": "5",
+   "hint": "세 수 중 홀수가 0개, 1개, 2개, 3개일 때 ab + bc + ca는 각각 홀수일까 짝수일까? 표를 채우고 나면 무엇이 보일까?",
+   "sol": [
+    "weekly/m013_sol1.png",
+    "weekly/m013_sol2.png",
+    "weekly/m013_sol3.png"
+   ],
+   "prob_pdf": "weekly/m013_prob.pdf",
+   "sol_pdf": "weekly/m013_sol.pdf",
+   "src": "2026년 10월 고1 전국연합학력평가 13번"
+  },
+  {
+   "from": "2027-02-15T00:00:00+09:00",
+   "id": "m014",
+   "no": 14,
+   "subject": "공통수학1",
+   "unit": "행렬",
+   "img": "weekly/m014_prob.png",
+   "type": "mc",
+   "answer": "4",
+   "hint": "A, A², A³을 나란히 놓으면, 한 번 곱할 때마다 무엇이 더해질까?",
+   "sol": [
+    "weekly/m014_sol1.png",
+    "weekly/m014_sol2.png",
+    "weekly/m014_sol3.png"
+   ],
+   "prob_pdf": "weekly/m014_prob.pdf",
+   "sol_pdf": "weekly/m014_sol.pdf",
+   "src": "2025년 9월 고1 전국연합학력평가 8번"
+  },
+  {
+   "from": "2027-02-22T00:00:00+09:00",
+   "id": "m015",
+   "no": 15,
+   "subject": "공통수학2",
+   "unit": "도형의 방정식",
+   "img": "weekly/m015_prob.png",
+   "type": "mc",
+   "answer": "3",
+   "hint": "원점에서 점 (1, 3)까지의 거리는 얼마일까? 그 값과 √5를 나란히 놓으면 어떤 삼각형이 보일까?",
+   "sol": [
+    "weekly/m015_sol1.png",
+    "weekly/m015_sol2.png",
+    "weekly/m015_sol3.png"
+   ],
+   "prob_pdf": "weekly/m015_prob.pdf",
+   "sol_pdf": "weekly/m015_sol.pdf",
+   "src": "2024년 9월 고1 전국연합학력평가 13번"
   }
  ],
  "try": [
