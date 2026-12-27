@@ -113,6 +113,25 @@
    "prob_pdf": "weekly/m006_prob.pdf",
    "sol_pdf": "weekly/m006_sol.pdf",
    "src": "2022년 11월 고2 전국연합학력평가 10번"
+  },
+  {
+   "from": "2026-12-28T00:00:00+09:00",
+   "id": "m007",
+   "no": 7,
+   "subject": "확률과 통계",
+   "unit": "경우의 수",
+   "img": "weekly/m007_prob.png",
+   "type": "mc",
+   "answer": "4",
+   "hint": "5장을 골라 나열하고 나면 카드 한 장이 남는다. 그 남은 한 장은 정말 버려야 할까?",
+   "sol": [
+    "weekly/m007_sol1.png",
+    "weekly/m007_sol2.png",
+    "weekly/m007_sol3.png"
+   ],
+   "prob_pdf": "weekly/m007_prob.pdf",
+   "sol_pdf": "weekly/m007_sol.pdf",
+   "src": "2020년 10월 고3 전국연합학력평가 수학 가형 10번"
   }
  ],
  "try": [
