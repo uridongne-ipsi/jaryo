@@ -25,7 +25,7 @@
    "end": "2027-03-01T00:00:00+09:00",
    "tag": "예비 고1·2·3",
    "title": "마지막 조각",
-   "sub": "흔들리지 않는 1등급을 위한 책 · 무료 맛보기",
+   "sub": "흔들리지 않는 1등급을 위한 책 · 무료 미리보기",
    "url": "https://uridongne-ipsi.co.kr/book/?utm_source=app_season"
   }
  ],
@@ -728,7 +728,7 @@
    "end": "2027-03-01T00:00:00+09:00",
    "tag": "예비 고1·2·3 · 마지막 조각",
    "title": "흔들리지 않는 1등급을 위한 책",
-   "sub": "공통수학 · 대수 · 미적분Ⅰ · 확률과 통계\n무료 맛보기",
+   "sub": "공통수학 · 대수 · 미적분Ⅰ · 확률과 통계\n무료 미리보기",
    "imgs": [
     "https://uridongne-ipsi.co.kr/book/img/cover_common.jpg",
     "https://uridongne-ipsi.co.kr/book/img/cover_algebra.jpg",
@@ -825,7 +825,7 @@
  "front": {
   "shelf": {
    "title": "책장",
-   "sub": "책마다 무료 맛보기 PDF",
+   "sub": "책마다 무료 미리보기 PDF",
    "books": [
     {
      "imgs": [
