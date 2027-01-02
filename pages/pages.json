@@ -804,6 +804,12 @@
    "n": "realanswer"
   },
   {
+   "b": "약술형 논술\n단원별 문제집",
+   "s": "14개 대학 기출, 줄마다 걸린 점수까지\n대수편 · 미적분Ⅰ편 두 권",
+   "url": "https://uridongne-ipsi.co.kr/shortanswer/",
+   "n": "shortanswer"
+  },
+  {
    "b": "알고 가는 입시\n학부모 입시책",
    "s": "2027년 고1 · 고2 · 고3 학부모편\n기본 상식부터 많이들 후회하는 것까지",
    "url": "https://uridongne-ipsi.co.kr/parents/",
@@ -845,11 +851,21 @@
      "imgs": [
       "https://uridongne-ipsi.co.kr/realanswer/img/cover_suneung.jpg"
      ],
-     "tag": "새로 나온 책 · 기출 문제집 4권",
+     "tag": "난이도순 기출 문제집 · 4권",
      "h": "수리논술 실전 답안",
      "p": "기출을 직접 써 보고,\n채점기준과 줄마다 견줍니다",
      "url": "https://uridongne-ipsi.co.kr/realanswer/",
      "n": "realanswer"
+    },
+    {
+     "imgs": [
+      "https://uridongne-ipsi.co.kr/shortanswer/img/cover_algebra.jpg"
+     ],
+     "tag": "새로 나온 책 · 14개 대학 기출 2권",
+     "h": "약술형 논술 단원별 문제집",
+     "p": "답안의 어느 줄에\n몇 점이 걸려 있는지 보여 드립니다",
+     "url": "https://uridongne-ipsi.co.kr/shortanswer/",
+     "n": "shortanswer"
     },
     {
      "imgs": [
